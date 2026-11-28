@@ -1,9 +1,8 @@
 /* ==================== TYPED TEXT ==================== */
 const typedStrings = [
-    'Frontend Developer',
-    'Backend Developer',
-    'Passionate about clean code',
+    'Software Developer',
     'Problem Solver',
+    'Passionate about clean code',
     'Always Learning & Growing'
 ];
 
