@@ -1257,6 +1257,25 @@ button { font-family: var(--font-body); }
     font-size: 0.85rem;
 }
 
+.exp-link {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-underline-offset: 3px;
+    transition: var(--transition);
+}
+
+.exp-link:hover { text-decoration-style: solid; }
+
+/* Cardul de proiect spre care se face scroll din Experiență */
+#project-document-generator { scroll-margin-top: calc(var(--nav-height) + 24px); }
+
+.project-card.highlight {
+    border-color: var(--accent);
+    box-shadow: var(--shadow-accent);
+}
+
 .exp-sublist {
     display: flex;
     flex-direction: column;

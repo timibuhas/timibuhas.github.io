@@ -53,7 +53,7 @@ const translations = {
 
         'exp.title': 'Professional Experience',
         'exp.free.period': 'Jun 2026 – Present',
-        'exp.free.main': 'Developed the Document Generator web application for an electrical installation company, automating the paperwork for grid connection and photovoltaic projects',
+        'exp.free.main': 'Developed the <a href="#project-document-generator" class="exp-link">Document Generator</a> web application for an electrical installation company, automating the paperwork for grid connection and photovoltaic projects',
         'exp.free.sub1': 'Management of clients, companies, grid connection and photovoltaic projects',
         'exp.free.sub2': 'Automatic generation of Word documents from templates and single-line electrical diagrams for each project',
         'exp.free.sub3': 'ID card reading via OCR, eliminating manual data entry',

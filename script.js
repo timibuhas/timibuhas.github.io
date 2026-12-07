@@ -149,6 +149,27 @@ filterBtns.forEach(btn => {
     });
 });
 
+/* ==================== LINK DIN EXPERIENȚĂ → CARD PROIECT ==================== */
+// Delegat pe document (în faza de capture) ca să meargă și după schimbarea limbii,
+// când link-ul e recreat, și ca filtrul să fie resetat înainte de scroll.
+document.addEventListener('click', (e) => {
+    const link = e.target.closest('.exp-link');
+    if (!link) return;
+
+    const card = document.querySelector(link.getAttribute('href'));
+    if (!card) return;
+
+    if (card.classList.contains('hidden')) {
+        const allBtn = document.querySelector('.filter-btn[data-filter="all"]');
+        if (allBtn) allBtn.click();
+    }
+
+    card.classList.remove('highlight');
+    void card.offsetWidth;
+    card.classList.add('highlight');
+    setTimeout(() => card.classList.remove('highlight'), 1800);
+}, true);
+
 /* ==================== EMAILJS INIT ==================== */
 emailjs.init('ZXTyRb8M7bdB_9c5k');
 
