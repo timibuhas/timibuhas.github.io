@@ -177,20 +177,20 @@ function validateField(field, errorId, customMsg) {
     };
 
     if (!value) {
-        setError(customMsg || 'Acest câmp este obligatoriu.');
+        setError(customMsg || t('required'));
         return false;
     }
 
     if (field.type === 'email') {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         if (!emailRegex.test(value)) {
-            setError('Te rugăm să introduci o adresă de email validă.');
+            setError(t('invalidEmail'));
             return false;
         }
     }
 
     if (field.id === 'message' && value.length < 20) {
-        setError('Mesajul trebuie să aibă cel puțin 20 de caractere.');
+        setError(t('shortMessage'));
         return false;
     }
 
@@ -211,6 +211,16 @@ function validateField(field, errorId, customMsg) {
     });
 });
 
+// Re-afișează erorile vizibile în limba nou selectată
+document.addEventListener('languagechange', () => {
+    ['name', 'email', 'subject', 'message'].forEach(id => {
+        const field = document.getElementById(id);
+        if (field.classList.contains('error')) {
+            validateField(field, `${id}-error`, field.value.trim() ? undefined : t(`${id}Required`));
+        }
+    });
+});
+
 form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
@@ -220,10 +230,10 @@ form.addEventListener('submit', async (e) => {
     const message = document.getElementById('message');
 
     const isValid = [
-        validateField(name, 'name-error', 'Te rugăm să introduci numele tău.'),
-        validateField(email, 'email-error', 'Te rugăm să introduci emailul tău.'),
-        validateField(subject, 'subject-error', 'Te rugăm să introduci subiectul.'),
-        validateField(message, 'message-error', 'Te rugăm să introduci un mesaj.')
+        validateField(name, 'name-error', t('nameRequired')),
+        validateField(email, 'email-error', t('emailRequired')),
+        validateField(subject, 'subject-error', t('subjectRequired')),
+        validateField(message, 'message-error', t('messageRequired'))
     ].every(Boolean);
 
     if (!isValid) return;
@@ -253,7 +263,7 @@ form.addEventListener('submit', async (e) => {
         })
         .catch((err) => {
             console.error('EmailJS error:', err);
-            alert('A apărut o eroare la trimitere. Te rugăm să încerci din nou sau scrie direct la timoteibuhas@gmail.com');
+            alert(t('sendError'));
         })
         .finally(() => {
             btnIcon.style.display = '';

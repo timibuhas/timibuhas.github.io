@@ -26,17 +26,20 @@
         <div class="nav-container">
 
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#about" class="nav-link">Despre</a></li>
-                <li><a href="#skills" class="nav-link">Skill-uri</a></li>
-                <li><a href="#projects" class="nav-link">Proiecte</a></li>
-                <li><a href="#experience" class="nav-link">Experiență</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">Despre</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skill-uri</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Proiecte</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experiență</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
             <div class="nav-actions">
+                <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Schimbă limba / Change language">
+                    <span data-lang="ro" class="active">RO</span><span data-lang="en">EN</span>
+                </button>
                 <a href="https://drive.google.com/uc?export=download&id=1Yu0SD_RaPguGesOt2Dz9sz4tshDumTvm" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
                     <i class="fas fa-download"></i> CV
                 </a>
-                <button class="hamburger" id="hamburger" aria-label="Meniu">
+                <button class="hamburger" id="hamburger" aria-label="Meniu" data-i18n-aria="aria.menu">
                     <span></span>
                     <span></span>
                     <span></span>
@@ -53,7 +56,7 @@
         <div class="hero-content">
 
             <h1 class="hero-name fade-in delay-1">
-               <span class="hero-name2">Salut, sunt </span> Buhaș Timotei
+               <span class="hero-name2" data-i18n="hero.greeting">Salut, sunt </span> Buhaș Timotei
             </h1>
             <div class="hero-title fade-in delay-2">
                 <span class="typed-text" id="typed"></span><span class="cursor">|</span>
@@ -61,10 +64,10 @@
 
             <div class="hero-actions fade-in delay-4">
                 <a href="https://drive.google.com/uc?export=download&id=1npkNZerDvP_NxyRVNITZTvTJEihVV0OZ" target="_blank" rel="noopener" class="btn btn-primary">
-                    <i class="fas fa-download"></i> Descarcă CV
+                    <i class="fas fa-download"></i> <span data-i18n="hero.downloadCv">Descarcă CV</span>
                 </a>
                 <a href="#contact" class="btn btn-outline">
-                    <i class="fas fa-paper-plane"></i> Contactează-mă
+                    <i class="fas fa-paper-plane"></i> <span data-i18n="hero.contactMe">Contactează-mă</span>
                 </a>
             </div>
             <!--
@@ -88,7 +91,7 @@
     <section id="about" class="about section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Despre mine</h2>
+                <h2 class="section-title" data-i18n="about.title">Despre mine</h2>
             </div>
             <div class="about-grid">
                 <div class="about-image reveal">
@@ -100,36 +103,36 @@
                 </div>
                 <div class="about-content reveal">
                     <h3 class="about-subtitle">Software Developer</h3>
-                    <p class="about-text">
-                        Salut! Sunt Timotei. Pasiunea pentru a crea aplicații și jocuri o am de mic, iar în liceu am început să-mi fac singur primele jocuri și aplicații simple. De atunci am adunat peste 4 ani de experiență în dezvoltarea de aplicații web moderne, atât în proiecte profesionale, cât și în proiecte personale și academice. Am lucrat cu tehnologii precum .NET, FastAPI, React, PostgreSQL și construiesc aplicații web gândite pentru performanță și scalabilitate.
+                    <p class="about-text" data-i18n="about.p1">
+                        Salut! Sunt Timotei. Pasiunea pentru a crea aplicații și jocuri o am de mic. În liceu am început să construiesc primele jocuri și aplicații simple, iar de atunci am adunat peste 4 ani de experiență în dezvoltarea de aplicații web moderne, atât în proiecte profesionale, cât și în proiecte personale și academice. Am lucrat cu tehnologii precum .NET, FastAPI, React, PostgreSQL și construiesc aplicații gândite pentru performanță și scalabilitate.
                     </p>
-                    <p class="about-text">
-                       Sunt mereu în căutarea de noi provocări tehnice și oportunități de a-mi îmbunătăți abilitățile.
+                    <p class="about-text" data-i18n="about.p2">
+                       Sunt mereu în căutarea de noi provocări și oportunități de a-mi îmbunătăți abilitățile.
                     </p>
                     <div class="about-goals">
-                        <h4>Obiective profesionale</h4>
+                        <h4 data-i18n="about.goalsTitle">Obiective profesionale</h4>
                         <ul>
-                            <li><i class="fas fa-check-circle"></i> Consolidarea cunoștințelor în arhitecturi frontend și backend</li>
-                            <li><i class="fas fa-check-circle"></i> Familiarizarea cu workflow-uri de echipă în proiecte reale</li>
-                            <li><i class="fas fa-check-circle"></i> Explorarea tehnologiilor AI/ML</li>
+                            <li><i class="fas fa-check-circle"></i> <span data-i18n="about.goal1">Consolidarea cunoștințelor în arhitecturi frontend și backend</span></li>
+                            <li><i class="fas fa-check-circle"></i> <span data-i18n="about.goal2">Familiarizarea cu workflow-uri de echipă în proiecte reale</span></li>
+                            <li><i class="fas fa-check-circle"></i> <span data-i18n="about.goal3">Explorarea tehnologiilor AI/ML</span></li>
                         </ul>
                     </div>
                     <div class="about-info-grid">
                         <div class="info-item">
-                            <span class="info-label">Locație</span>
-                            <span class="info-value">Oradea, România</span>
+                            <span class="info-label" data-i18n="info.location">Locație</span>
+                            <span class="info-value" data-i18n="info.city">Oradea, România</span>
                         </div>
                         <div class="info-item">
                             <span class="info-label">Email</span>
                             <span class="info-value">timoteibuhas@gmail.com</span>
                         </div>
                         <div class="info-item">
-                            <span class="info-label">Disponibilitate</span>
+                            <span class="info-label" data-i18n="info.availability">Disponibilitate</span>
                             <span class="info-value">Full-time / Freelance</span>
                         </div>
                         <div class="info-item">
-                            <span class="info-label">Limbi</span>
-                            <span class="info-value">Română, Engleză</span>
+                            <span class="info-label" data-i18n="info.languages">Limbi</span>
+                            <span class="info-value" data-i18n="info.languagesValue">Română, Engleză</span>
                         </div>
                     </div>
                 </div>
@@ -138,15 +141,15 @@
             <!-- Education Timeline -->
             <div class="education reveal">
                 <h3 class="subsection-title">
-                    <i class="fas fa-graduation-cap"></i> Educație
+                    <i class="fas fa-graduation-cap"></i> <span data-i18n="edu.title">Educație</span>
                 </h3>
                 <div class="edu-timeline">
                     <div class="edu-item">
                         <div class="edu-marker"></div>
                         <div class="edu-content">
                             <span class="edu-date">2018 – 2022</span>
-                            <h4>Bacalaureat</h4>
-                            <p>Colegiul Național "Iosif Vulcan", profil Matematică-Informatică</p>
+                            <h4 data-i18n="edu.bac">Bacalaureat</h4>
+                            <p data-i18n="edu.bacSchool">Colegiul Național "Iosif Vulcan", profil Matematică-Informatică</p>
 
                         </div>
                     </div>
@@ -154,8 +157,8 @@
                         <div class="edu-marker"></div>
                         <div class="edu-content">
                             <span class="edu-date">2022 – 2026</span>
-                            <h4>Licență în Tehnologia Informației</h4>
-                            <p>Universitatea din Oradea, Facultatea de Inginerie Electrică și Tehnologia Informației</p>
+                            <h4 data-i18n="edu.bachelor">Licență în Tehnologia Informației</h4>
+                            <p data-i18n="edu.university">Universitatea din Oradea, Facultatea de Inginerie Electrică și Tehnologia Informației</p>
 
                         </div>
                     </div>
@@ -163,9 +166,9 @@
                         <div class="edu-marker"></div>
                         <div class="edu-content">
                             <span class="edu-date">2026 – 2028</span>
-                            <h4>Master în Management în Tehnologia Informației</h4>
-                            <p>Universitatea din Oradea, Facultatea de Inginerie Electrică și Tehnologia Informației</p>
-                            <span class="edu-tag">În curs</span>
+                            <h4 data-i18n="edu.master">Master în Management în Tehnologia Informației</h4>
+                            <p data-i18n="edu.university">Universitatea din Oradea, Facultatea de Inginerie Electrică și Tehnologia Informației</p>
+                            <span class="edu-tag" data-i18n="edu.inProgress">În curs</span>
                         </div>
                     </div>
                 </div>
@@ -177,7 +180,7 @@
     <section id="skills" class="skills section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Skill-uri & Tehnologii</span></h2>
+                <h2 class="section-title" data-i18n="skills.title">Skill-uri & Tehnologii</h2>
             </div>
             <div class="skills-grid">
                 <div class="skills-category reveal">
@@ -232,7 +235,7 @@
 
             <!-- Tech Icons -->
             <div class="tech-icons reveal">
-                <h3 class="tech-title">Tehnologii cu care lucrez</h3>
+                <h3 class="tech-title" data-i18n="skills.techTitle">Tehnologii cu care lucrez</h3>
                 <div class="tech-grid">
                     <div class="tech-icon" title="HTML5"><i class="fab fa-html5" style="color:#E44D26"></i><span>HTML5</span></div>
                     <div class="tech-icon" title="CSS3"><i class="fab fa-css3-alt" style="color:#264DE4"></i><span>CSS3</span></div>
@@ -254,10 +257,10 @@
     <section id="projects" class="projects section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Proiectele mele</span></h2>
+                <h2 class="section-title" data-i18n="projects.title">Proiectele mele</h2>
             </div>
             <div class="project-filters reveal">
-                <button class="filter-btn active" data-filter="all">Toate</button>
+                <button class="filter-btn active" data-filter="all" data-i18n="projects.all">Toate</button>
                 <button class="filter-btn" data-filter="web">Web App</button>
                 <button class="filter-btn" data-filter="games">Games</button>
             </div>
@@ -276,12 +279,12 @@
                             <span class="project-tag">OpenCV</span>
                         </div>
                         <h3 class="project-title">Document generator</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.docgen">
                             Aplicație web pentru o firmă de instalații electrice, care automatizează documentația proiectelor de branșament și fotovoltaice. Generează documentele Word și schemele electrice, citește datele din cartea de identitate prin OCR și depune automat cererile ATR pe portalul distribuitorului
                         </p>
                         <div class="project-footer">
                             <a href="https://github.com/timibuhas/document-generator" class="project-github-btn"><i class="fab fa-github"></i> GitHub</a>
-                            <a href="https://youtu.be/9toKvlLStjM" class="project-demo-btn"><i class="fab fa-youtube"></i> Demo</a>
+                            <a href="https://youtu.be/aCywei-mURc" class="project-demo-btn"><i class="fab fa-youtube"></i> Demo</a>
                         </div>
                     </div>
                 </div>
@@ -295,7 +298,7 @@
                             <span class="project-tag">PostgreSQL</span>
                         </div>
                         <h3 class="project-title">TapTicket</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.tapticket">
                             Aplicație web full-stack pentru managementul unui cinematograf (proiect de licență). Permite navigarea catalogului de filme, rezervarea locurilor printr-un selector vizual interactiv, un asistent AI conversațional și un panou complet de administrare.
                         </p>
                         <div class="project-footer">
@@ -315,7 +318,7 @@
                             <span class="project-tag">PostgreSQL</span>
                         </div>
                         <h3 class="project-title">Car Rental</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.carrental">
                             Aplicație pentru gestionarea unei firme de închirieri auto.
                             Permite administrarea flotei de mașini, rezervărilor și a clienților.
                         </p>
@@ -334,7 +337,7 @@
                             <span class="project-tag">Unity</span>
                         </div>
                         <h3 class="project-title">Wave Survival</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.wave">
                            Joc shooter în care jucătorul supraviețuiește unor valuri de zombi din ce în ce mai dificile, cu mecanici de bază precum spawning, combat și progresia dificultății.
                         </p>
                         <div class="project-footer">
@@ -352,7 +355,7 @@
                             <span class="project-tag">Processing</span>
                         </div>
                         <h3 class="project-title">Card Matching Game</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.cardmatch">
                           Joc de tip card matching (memory game). Scopul jocului este de a găsi toate perechile de cărți identice cu un număr cât mai mic de încercări și într-un timp cât mai scurt.
                         </p>
                         <div class="project-footer">
@@ -370,7 +373,7 @@
                             <span class="project-tag">.NET WPF</span>
                         </div>
                         <h3 class="project-title">Minesweeper</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.minesweeper">
                             Joc Minesweeper care reproduce mecanicile clasice ale jocului, realizat ca proiect educațional pentru învățarea dezvoltării aplicațiilor desktop și a programării orientate pe obiect.
                         </p>
                         <div class="project-footer">
@@ -390,7 +393,7 @@
                             <span class="project-tag">MySQL</span>
                         </div>
                         <h3 class="project-title">Phonebook</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.phonebook">
                            Aplicație de tip agendă telefonică dezvoltată cu PHP, MySQL și React, care permite gestionarea contactelor și grupurilor prin operații CRUD și funcții de căutare, realizată ca proiect de atestat în clasa a 12-a.
                         </p>
                         <div class="project-footer">
@@ -408,7 +411,7 @@
                             <span class="project-tag">React</span>
                         </div>
                         <h3 class="project-title">Sort Algorithm</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.sort">
                           Proiect realizat în React.js care vizualizează algoritmi de sortare precum Bubble Sort, Quick Sort și Selection Sort, permițând urmărirea pas cu pas a funcționării lor pe date generate aleatoriu, cu scopul de a înțelege și demonstra mai ușor logica acestor algoritmi.
                         </p>
                         <div class="project-footer">
@@ -426,7 +429,7 @@
                             <span class="project-tag">.NET WPF</span>
                         </div>
                         <h3 class="project-title">Color Memory Game</h3>
-                        <p class="project-description">
+                        <p class="project-description" data-i18n="proj.colormem">
                           Joc de memorie bazat pe culori, dezvoltat în .NET WPF, în care jucătorul trebuie să reproducă secvențe de culori generate aleator, cu dificultate crescândă la fiecare 5 runde, realizat ca proiect educațional pentru învățarea dezvoltării aplicațiilor desktop și a logicii interactive bazate pe evenimente.
                         </p>
                         <div class="project-footer">
@@ -444,9 +447,46 @@
     <section id="experience" class="experience section">
         <div class="container">
             <div class="section-header">
-                <h2 class="section-title">Experiență Profesională</span></h2>
+                <h2 class="section-title" data-i18n="exp.title">Experiență Profesională</h2>
             </div>
             <div class="exp-timeline">
+
+                <div class="exp-item reveal">
+                    <div class="exp-connector">
+                        <div class="exp-dot"></div>
+                        <div class="exp-line"></div>
+                    </div>
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div class="exp-company-info">
+                                <div class="exp-logo"><i class="fas fa-laptop-code"></i></div>
+                                <div>
+                                    <h3 class="exp-position">Software Developer</h3>
+                                    <h4 class="exp-company">Freelance</h4>
+                                </div>
+                            </div>
+                            <div class="exp-meta">
+                                <span class="exp-period"><i class="fas fa-calendar-alt"></i> <span data-i18n="exp.free.period">Iun 2026 – Prezent</span></span>
+                                <span class="exp-badge remote">Remote</span>
+                            </div>
+                        </div>
+                        <ul class="exp-list">
+                            <li>
+                                <div>
+                                    <span data-i18n="exp.free.main">Dezvoltarea aplicației web Document Generator pentru o firmă de instalații electrice, care automatizează documentația proiectelor de branșament și fotovoltaice</span>
+                                    <ul class="exp-sublist">
+                                        <li data-i18n="exp.free.sub1">Generarea automată a documentelor Word și a schemelor electrice pe baza datelor introduse</li>
+                                        <li data-i18n="exp.free.sub2">Extragerea datelor din cartea de identitate / CUI, eliminând introducerea manuală</li>
+                                        <li data-i18n="exp.free.sub3">Depunerea automată a cererilor ATR pe portalul distribuitorului de energie</li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="exp-tags">
+                            <span>React</span><span>ASP.NET</span><span>PostgreSQL</span><span>GraphQL (Hasura)</span><span>Python</span><span>OpenCV</span>
+                        </div>
+                    </div>
+                </div>
 
                 <div class="exp-item reveal">
                     <div class="exp-connector">
@@ -463,15 +503,15 @@
                                 </div>
                             </div>
                             <div class="exp-meta">
-                                <span class="exp-period"><i class="fas fa-calendar-alt"></i> Iun 2022 – Mai 2026</span>
+                                <span class="exp-period"><i class="fas fa-calendar-alt"></i> <span data-i18n="exp.ovi.period">Iun 2022 – Mai 2026</span></span>
                                 <span class="exp-badge ">On site</span>
                             </div>
                         </div>
                         <ul class="exp-list">
-                            <li>Dezvoltarea unei aplicații interne pentru automatizarea generării de documente, reducând volumul de muncă manual și îmbunătățind eficiența procesării</li>
-                            <li>Implementarea automatizării fluxului de lucru pentru crearea și gestionarea documentelor</li>
-                            <li>Îmbunătățirea eficienței operaționale prin eliminarea sarcinilor administrative repetitive</li>
-                            <li>Proiectarea și menținerea unei soluții scalabile pentru gestionarea documentelor interne</li>
+                            <li data-i18n="exp.ovi.1">Dezvoltarea unei aplicații interne pentru automatizarea generării de documente, reducând volumul de muncă manual și îmbunătățind eficiența procesării</li>
+                            <li data-i18n="exp.ovi.2">Implementarea automatizării fluxului de lucru pentru crearea și gestionarea documentelor</li>
+                            <li data-i18n="exp.ovi.3">Îmbunătățirea eficienței operaționale prin eliminarea sarcinilor administrative repetitive</li>
+                            <li data-i18n="exp.ovi.4">Proiectarea și menținerea unei soluții scalabile pentru gestionarea documentelor interne</li>
                         </ul>
                         <div class="exp-tags">
                             <span>React</span><span>ASP.NET</span><span>PostgreSQL</span><span>Docker</span>
@@ -489,7 +529,7 @@
         <div class="container">
             <div class="section-header">
                 <h2 class="section-title">Contact </h2>
-                <p class="section-subtitle">
+                <p class="section-subtitle" data-i18n="contact.subtitle">
                  Trimite-mi un mesaj și îți răspund în maxim 24h.
                 </p>
             </div>
@@ -506,15 +546,15 @@
                     <div class="contact-card">
                         <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
                         <div>
-                            <h4>Locație</h4>
-                            <span>Oradea, România</span>
+                            <h4 data-i18n="info.location">Locație</h4>
+                            <span data-i18n="info.city">Oradea, România</span>
                         </div>
                     </div>
                     <div class="contact-card">
                         <div class="contact-icon"><i class="fas fa-clock"></i></div>
                         <div>
-                            <h4>Program</h4>
-                            <span>Luni – Vineri, 9:00 – 18:00</span>
+                            <h4 data-i18n="contact.hours">Program</h4>
+                            <span data-i18n="contact.hoursValue">Luni – Vineri, 9:00 – 18:00</span>
                         </div>
                     </div>
                     <div class="social-block">
@@ -534,34 +574,34 @@
                     <form class="contact-form" id="contact-form" novalidate>
                         <div class="form-row">
                             <div class="form-group">
-                                <label for="name">Nume complet</label>
-                                <input type="text" id="name" name="name" placeholder="Ioan Popescu" required>
+                                <label for="name" data-i18n="form.name">Nume complet</label>
+                                <input type="text" id="name" name="name" placeholder="Ioan Popescu" data-i18n-placeholder="form.namePh" required>
                                 <span class="form-error" id="name-error"></span>
                             </div>
                             <div class="form-group">
-                                <label for="email">Adresă email</label>
-                                <input type="email" id="email" name="email" placeholder="ioan@example.com" required>
+                                <label for="email" data-i18n="form.email">Adresă email</label>
+                                <input type="email" id="email" name="email" placeholder="ioan@example.com" data-i18n-placeholder="form.emailPh" required>
                                 <span class="form-error" id="email-error"></span>
                             </div>
                         </div>
                         <div class="form-group">
-                            <label for="subject">Subiect</label>
-                            <input type="text" id="subject" name="subject" placeholder="Colaborare proiect web" required>
+                            <label for="subject" data-i18n="form.subject">Subiect</label>
+                            <input type="text" id="subject" name="subject" placeholder="Colaborare proiect web" data-i18n-placeholder="form.subjectPh" required>
                             <span class="form-error" id="subject-error"></span>
                         </div>
                         <div class="form-group">
-                            <label for="message">Mesaj</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Descrie proiectul sau întrebarea ta..." required></textarea>
+                            <label for="message" data-i18n="form.message">Mesaj</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Descrie proiectul sau întrebarea ta..." data-i18n-placeholder="form.messagePh" required></textarea>
                             <span class="form-error" id="message-error"></span>
                         </div>
                         <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
                             <i class="fas fa-paper-plane btn-icon"></i>
-                            <span class="btn-text">Trimite Mesajul</span>
-                            <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> Se trimite...</span>
+                            <span class="btn-text" data-i18n="form.send">Trimite Mesajul</span>
+                            <span class="btn-loading" style="display:none"><i class="fas fa-spinner fa-spin"></i> <span data-i18n="form.sending">Se trimite...</span></span>
                         </button>
                         <div class="form-success" id="form-success" style="display:none">
                             <i class="fas fa-check-circle"></i>
-                            Mesajul a fost trimis cu succes! Voi reveni în curând.
+                            <span data-i18n="form.success">Mesajul a fost trimis cu succes! Voi reveni în curând.</span>
                         </div>
                     </form>
                 </div>
@@ -575,9 +615,9 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-links">
-                    <a href="#hero">Acasă</a>
-                    <a href="#about">Despre</a>
-                    <a href="#projects">Proiecte</a>
+                    <a href="#hero" data-i18n="nav.home">Acasă</a>
+                    <a href="#about" data-i18n="nav.about">Despre</a>
+                    <a href="#projects" data-i18n="nav.projects">Proiecte</a>
                     <a href="#contact">Contact</a>
                 </div>
                 <div class="footer-social">
@@ -586,7 +626,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2026 Timotei Buhas. Toate drepturile rezervate.</p>
+                <p data-i18n="footer.rights">© 2026 Timotei Buhas. Toate drepturile rezervate.</p>
             </div>
 
         </div>
@@ -595,12 +635,13 @@
     </footer>
 
     <!-- Back to top -->
-    <button id="back-to-top" class="back-to-top" title="Sus" aria-label="Sus">
+    <button id="back-to-top" class="back-to-top" title="Sus" aria-label="Sus" data-i18n-title="aria.top" data-i18n-aria="aria.top">
         <i class="fas fa-chevron-up"></i>
     </button>
 
     <!-- EmailJS SDK -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="i18n.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
