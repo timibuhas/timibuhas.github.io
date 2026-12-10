@@ -1269,7 +1269,7 @@ button { font-family: var(--font-body); }
 .exp-link:hover { text-decoration-style: solid; }
 
 /* Cardul de proiect spre care se face scroll din Experiență */
-#project-document-generator { scroll-margin-top: calc(var(--nav-height) + 24px); }
+.project-card[id] { scroll-margin-top: calc(var(--nav-height) + 24px); }
 
 .project-card.highlight {
     border-color: var(--accent);
