@@ -32,10 +32,11 @@ const translations = {
         'edu.inProgress': 'In progress',
 
         'skills.title': 'Skills & Technologies',
-        'skills.techTitle': 'Technologies I work with',
 
         'projects.title': 'My projects',
         'projects.all': 'All',
+        'skills.aiTitle': 'AI & Automation',
+
         'proj.docgen': 'Web application for an electrical installation company that automates the paperwork for grid connection and photovoltaic projects. It generates the Word documents and electrical diagrams, reads ID card data via OCR and automatically submits ATR requests on the distributor\'s portal.',
         'proj.tapticket': 'Full-stack web application for managing a cinema (bachelor\'s thesis project). It lets users browse the movie catalog, book seats through an interactive visual seat picker, talk to a conversational AI assistant, and includes a complete admin panel.',
         'proj.schedule': 'Web application for scheduling a church\'s live production team. Members sign up for positions themselves, following automatically calculated fairness rules, while an admin approves accounts and manages the schedule. Reminders are sent via SMS.',
